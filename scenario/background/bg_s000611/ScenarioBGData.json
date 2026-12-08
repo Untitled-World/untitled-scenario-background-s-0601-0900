@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8633369796178166523
+  },
+  "m_Name": "ScenarioBGData",
+  "ModelEffect": 0,
+  "AmbientColor": 0,
+  "BackgroundPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -3966390732344628727
+  },
+  "ForegroundPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}
